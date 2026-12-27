@@ -1,3 +1,32 @@
 # ietf-rfc-4518
 
-Use this package when you compare LDAP or X.500 strings as RFC 4518 prepares them: names in certificates, directory attribute values, numbers and telephone numbers.
+An independent implementation of IETF RFC 4518. Not affiliated with, endorsed by or certified by the IETF.
+
+RFC 4518: LDAP internationalized string preparation, by which two names are compared.
+
+Class: standard.
+
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+
+## Install
+
+- `.package(url: "https://github.com/rule-codes/ietf-rfc-4518", branch: "main")`
+- `.product(name: "IETF RFC 4518", package: "ietf-rfc-4518")`
+
+## Products
+
+- `IETF RFC 4518` (library)
+
+## Platforms
+
+- macOS 27
+- iOS 27
+- tvOS 27
+- watchOS 27
+- visionOS 27
+
+## Left out
+
+- Sections 1.1, 1.2, 1.3, 1.4, 1.5 and 1.6: advice that code cannot carry out. It introduces the preparation and states no step of it.
+- Section 2.1: in another package: the package that holds a string type transcodes it: rule-codes/ietf-rfc-5280 for the strings of a certificate
+- Section 3: advice that code cannot carry out. It holds remarks on security.
