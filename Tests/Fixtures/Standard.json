@@ -1,0 +1,143 @@
+{
+  "document": "RFC 4518",
+  "shown": [
+    {
+      "clauses": [
+        "section 2"
+      ],
+      "code": [
+        "IETF.RFC.4518.Preparation.prepare"
+      ],
+      "tests": [
+        "soft hyphens, controls and the zero width space are mapped to nothing",
+        "every separator and line break is a space",
+        "case ignore folds as table B 2 and case exact does not",
+        "an accent written in two ways is one"
+      ]
+    },
+    {
+      "clauses": [
+        "section 2.2"
+      ],
+      "code": [
+        "IETF.RFC.4518.Preparation.prepare"
+      ],
+      "tests": [
+        "soft hyphens, controls and the zero width space are mapped to nothing",
+        "every separator and line break is a space",
+        "case ignore folds as table B 2 and case exact does not"
+      ]
+    },
+    {
+      "clauses": [
+        "section 2.3"
+      ],
+      "code": [
+        "IETF.RFC.4518.Preparation.prepare"
+      ],
+      "tests": [
+        "an accent written in two ways is one"
+      ]
+    },
+    {
+      "clauses": [
+        "section 2.4"
+      ],
+      "code": [
+        "IETF.RFC.4518.Preparation.prepare"
+      ],
+      "tests": [
+        "unassigned, private, non character and replacement code points are prohibited"
+      ]
+    },
+    {
+      "clauses": [
+        "section 2.5"
+      ],
+      "code": [
+        "IETF.RFC.4518.Preparation.prepare"
+      ],
+      "tests": [
+        "right to left characters are accepted beside left to right ones"
+      ]
+    },
+    {
+      "clauses": [
+        "section 2.6"
+      ],
+      "code": [
+        "IETF.RFC.4518.Matching",
+        "IETF.RFC.4518.Preparation.prepare"
+      ],
+      "tests": [
+        "a string of spaces is two spaces",
+        "numeric strings lose their spaces and telephone numbers their hyphens too"
+      ]
+    },
+    {
+      "clauses": [
+        "section 2.6.1",
+        "section B"
+      ],
+      "code": [
+        "IETF.RFC.4518.Preparation.prepare"
+      ],
+      "tests": [
+        "a string of spaces is two spaces",
+        "a space before a combining mark is a character",
+        "a substring keeps a space only where section 2 6 1 gives it one"
+      ]
+    },
+    {
+      "clauses": [
+        "section 2.6.2",
+        "section 2.6.3"
+      ],
+      "code": [
+        "IETF.RFC.4518.Preparation.prepare"
+      ],
+      "tests": [
+        "numeric strings lose their spaces and telephone numbers their hyphens too"
+      ]
+    },
+    {
+      "clauses": [
+        "section A"
+      ],
+      "code": [
+        "IETF.RFC.4518.Preparation.prepare"
+      ],
+      "tests": [
+        "a space before a combining mark is a character"
+      ]
+    }
+  ],
+  "left out": [
+    {
+      "clauses": [
+        "section 1.1",
+        "section 1.2",
+        "section 1.3",
+        "section 1.4",
+        "section 1.5",
+        "section 1.6"
+      ],
+      "reason": "advice",
+      "why": "It introduces the preparation and states no step of it."
+    },
+    {
+      "clauses": [
+        "section 2.1"
+      ],
+      "reason": "another package",
+      "package": "the package that holds a string type transcodes it: rule-codes/ietf-rfc-5280 for the strings of a certificate"
+    },
+    {
+      "clauses": [
+        "section 3"
+      ],
+      "reason": "advice",
+      "why": "It holds remarks on security."
+    }
+  ]
+}
