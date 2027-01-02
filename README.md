@@ -2,11 +2,13 @@
 
 An independent implementation of IETF RFC 4518. Not affiliated with, endorsed by or certified by the IETF.
 
-RFC 4518: LDAP internationalized string preparation, by which two names are compared.
+Use this package when you compare LDAP or X.500 strings as RFC 4518 prepares them: names in certificates, directory attribute values, numbers and telephone numbers.
 
 Class: standard.
 
 Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €2,000 a year.
+
+Only this package's own tests cover it: no public test program and no public test data does.
 
 ## Install
 
